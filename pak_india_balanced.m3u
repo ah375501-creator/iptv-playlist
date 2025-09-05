@@ -1,0 +1,101 @@
+#EXTM3U
+
+################ SPORTS ################
+#EXTINF:-1 group-title="Sports", PTV Sports
+https://stream-03.nyc.dailymotion.com/sec(_9ERdFwnAbs1GZsc1AwhHS7bdVu_7y6CpaV_MGiVVf3iK-UG7sCF2YgknKicR_fC)/dm/3/x7vo6wz/s/live-0.m3u8
+#EXTINF:-1 group-title="Sports", Geo Super
+https://crichd.filofilmes.art/sexy.php/geosuper.m3u8
+#EXTINF:-1 group-title="Sports", Ten Sports
+https://crichd.filofilmes.art/sexy.php/tensports.m3u8
+#EXTINF:-1 group-title="Sports", DD Sports
+https://m3u-editor.com/serve/indiatv/ddsports.m3u8
+#EXTINF:-1 group-title="Sports", Star Sports 1 (Test)
+https://m3u-editor.com/serve/indiatv/starsports1.m3u8
+#EXTINF:-1 group-title="Sports", Sony Ten 1 (Test)
+https://m3u-editor.com/serve/indiatv/sonyten1.m3u8
+#EXTINF:-1 group-title="Sports", Eurosport
+https://m3u-editor.com/serve/intl/eurosport.m3u8
+#EXTINF:-1 group-title="Sports", Willow Cricket (Test)
+https://m3u-editor.com/serve/intl/willow.m3u8
+#EXTINF:-1 group-title="Sports", CricLife Max
+https://m3u-editor.com/serve/intl/criclifemax.m3u8
+#EXTINF:-1 group-title="Sports", Fight Sports
+https://m3u-editor.com/serve/intl/fightsports.m3u8
+
+################ NEWS ################
+#EXTINF:-1 group-title="News", Geo News
+https://jk3lz8xklw79-hls-live.5centscdn.com/GeoNews/73b317e31f9d46d29f64d0e7b22684d3.sdp/GeoNews.m3u8
+#EXTINF:-1 group-title="News", ARY News
+https://crichd.filofilmes.art/sexy.php/arynews.m3u8
+#EXTINF:-1 group-title="News", Dunya News
+https://dunyanews.akamaized.net/hls/live/2033743/dunyalive/index.m3u8
+#EXTINF:-1 group-title="News", Express News
+https://expressnews.akamaized.net/hls/live/2033741/expresslive/index.m3u8
+#EXTINF:-1 group-title="News", Samaa TV
+https://samaatv.akamaized.net/hls/live/2033740/samaalive/index.m3u8
+#EXTINF:-1 group-title="News", Bol News
+https://bolnewslive.akamaized.net/hls/live/2033739/bolnews/index.m3u8
+#EXTINF:-1 group-title="News", ABP News (India)
+https://abp-i.akamaihd.net/hls/live/765530/abpnews/master.m3u8
+#EXTINF:-1 group-title="News", Aaj Tak
+https://aajtaklive-amd.akamaized.net/hls/live/2014413/aajtak/aajtaklive/live_720p.m3u8
+#EXTINF:-1 group-title="News", Zee News
+https://d233nwklwv8p4.cloudfront.net/zee-news/index.m3u8
+#EXTINF:-1 group-title="News", NDTV India
+https://ndtvindia.live.cdn.bitgravity.com/cdn-live/_definst_/ndtvindia/live/playlist.m3u8
+#EXTINF:-1 group-title="News", Republic Bharat
+https://republictv.live.cdn.bitgravity.com/cdn-live/_definst_/republicbharat/live/playlist.m3u8
+#EXTINF:-1 group-title="News", BBC World News
+https://d2vnbkvjbims7j.cloudfront.net/containerA/LTN/playlist.m3u8
+#EXTINF:-1 group-title="News", CNN International
+https://d2vnbkvjbims7j.cloudfront.net/containerB/LTN/playlist.m3u8
+#EXTINF:-1 group-title="News", Al Jazeera English
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
+#EXTINF:-1 group-title="News", DW News
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 group-title="News", France 24
+https://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8
+
+################ ENTERTAINMENT ################
+#EXTINF:-1 group-title="Entertainment", Dangal TV
+https://live.dangalplay.com/dangal-ott/03.m3u8
+#EXTINF:-1 group-title="Entertainment", Sony Pal
+https://m3u-editor.com/serve/indiatv/sonypal.m3u8
+#EXTINF:-1 group-title="Entertainment", Colors Rishtey
+https://m3u-editor.com/serve/indiatv/colorsrishtey.m3u8
+#EXTINF:-1 group-title="Entertainment", Zoom TV
+https://m3u-editor.com/serve/indiatv/zoom.m3u8
+#EXTINF:-1 group-title="Entertainment", Shemaroo TV
+https://m3u-editor.com/serve/indiatv/shemaroo.m3u8
+#EXTINF:-1 group-title="Entertainment", DD National
+https://m3u-editor.com/serve/indiatv/ddnational.m3u8
+#EXTINF:-1 group-title="Entertainment", DD Retro
+https://m3u-editor.com/serve/indiatv/ddretro.m3u8
+#EXTINF:-1 group-title="Entertainment", PTV Home
+https://stream-03.nyc.dailymotion.com/sec(_9ERdFwnAbs1GZsc1AwhHQf1N7ZgVyHLaCj7q_fhK9xXHj0Q4Cs7lBUH4UZYpuYe)/dm/3/x7vo6xh/s/live-2.m3u8
+#EXTINF:-1 group-title="Entertainment", ARY Digital
+https://crichd.filofilmes.art/sexy.php/arydigital.m3u8
+
+################ MUSIC ################
+#EXTINF:-1 group-title="Music", 9XM
+https://m3u-editor.com/serve/indiatv/9xm.m3u8
+#EXTINF:-1 group-title="Music", B4U Music
+https://m3u-editor.com/serve/indiatv/b4umusic.m3u8
+#EXTINF:-1 group-title="Music", MTV Beats
+https://m3u-editor.com/serve/indiatv/mtvbeats.m3u8
+#EXTINF:-1 group-title="Music", 9X Jalwa
+https://m3u-editor.com/serve/indiatv/9xjalwa.m3u8
+#EXTINF:-1 group-title="Music", Mastiii
+https://m3u-editor.com/serve/indiatv/mastiii.m3u8
+
+################ KIDS ################
+#EXTINF:-1 group-title="Kids", Cartoon Network India
+https://m3u-editor.com/serve/indiatv/cartoonnetwork.m3u8
+#EXTINF:-1 group-title="Kids", Pogo TV
+https://m3u-editor.com/serve/indiatv/pogo.m3u8
+#EXTINF:-1 group-title="Kids", Hungama TV
+https://m3u-editor.com/serve/indiatv/hungama.m3u8
+#EXTINF:-1 group-title="Kids", Nickelodeon India
+https://m3u-editor.com/serve/indiatv/nickindia.m3u8
+#EXTINF:-1 group-title="Kids", DD Kids
+https://m3u-editor.com/serve/indiatv/ddkids.m3u8
